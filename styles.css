@@ -1,0 +1,154 @@
+.abadi {
+background-color: #0000;
+display : flex;
+justify-content: center;
+align-items: center;
+margin: 0;
+}
+
+.profil-container {
+background-color: #ffffff;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 1);
+width: 300px;
+text-align: letf;
+}
+
+h4 {
+color: #333;
+text-align: center;
+font-size: 1.5em;
+border-bottom: 2px solid #007bff;
+margin-bottom: 20px;
+padding-bottom: 10px;
+
+}
+a {
+display: inline-block;
+background-color: #007bff;
+color: white;
+padding: 10px 20px;
+border-radius: 5px;
+margin-top: 10px;
+text-decoration: none;
+
+}
+
+a:hover {
+background-color: #0056b3;
+}
+img {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	display: block;
+	object-fit: cover;
+	}
+
+
+#profil-info
+{
+	line-height: 1.8;
+	color: #555;
+	margin-bottom: 10px;
+	
+}
+
+
+.navbar {
+			background-color: gray;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 10px 20px;
+			}
+		
+			.logo {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				width: 15px;
+				height: 10px;
+				}
+				
+			.logo img {
+				width: 70px;
+				height: 70px;
+				border-radius: 50%;
+				display: flex;
+			}
+			
+			
+			.text-logo {
+				display: flex;
+				flex-direction: column;
+				line-height: 1.1;
+				}
+			
+			.judul {
+				font-weight: bold;
+				font-size: 18px;
+				}
+				
+			.subjudul {
+				font-size: 14px;
+				color: black;
+			}
+			
+			.nav-links {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+		
+}
+	.nav-links li a {
+	color: #ddd;
+	text-decoration: none;
+	font-size: 10px;
+	transition: 0.3x;
+		
+	background-color: white;
+	color: black;
+	padding: 10px 10px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	
+	
+	.nav-links li a:hover {
+	background-color: blue;
+	color: white;
+	}
+			
+			.navbar a {
+				color: blue;
+				text-decoration: none;
+					
+			}
+			
+			.navbar{
+				list-style: none;
+				display: flex;
+				color: #ddd;
+				font-size: 10px;
+				transition: 0.3s;
+				gap: 50px;
+			}
+			
+			.navbar li {
+				background-color: white;
+				color: #0077bff;
+				padding: 10px 20px;
+				text-dicoration: none;
+				font-weight: bold;
+				border-radius: 5px;
+				gap: 50px;
+				box-shadow:
+			}
+			
+			.navbar a:hover {
+				bacckground-color: gray;
+				color: blue;
+				}
